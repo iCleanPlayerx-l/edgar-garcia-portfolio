@@ -4,6 +4,7 @@ const contact = {
   email: "garciae2000@myyahoo.com",
   linkedin: "https://www.linkedin.com/in/edgar-garcia-224281370",
   reddit: "https://www.reddit.com/user/eddie3002/",
+  archive: "https://icleanplayerx.github.io/free-realms-ps3-items/",
 };
 
 const sections = {
@@ -15,6 +16,7 @@ const sections = {
   quests: "Quest research",
   qa: "QA testing",
   ps3: "PS3 restoration",
+  archive: "Picture archive",
   skills: "Skills",
   resume: "Resume",
   contact: "Contact",

@@ -29,7 +29,7 @@ const pages = {
       <div class="stats">${stats.map(([n, label]) => `<div class="stat"><b>${n}</b><span>${label}</span></div>`).join("")}</div>
       <section class="work-block">
       <div class="ruled-heading">
-      <h2>Two quests so far</h2>
+      <h2>Three quests so far</h2>
       <span></span>
       <a href="#qa">Browse QA reports</a>
       </div>${workCards()}</section>
@@ -42,7 +42,7 @@ const pages = {
   work() {
     return page(
       "work",
-      `${pageHead("Project archive", "Selected work", "My work on Free Realms spans two projects. The first focused on researching original content with OSFR. The second focuses on testing a local PS3 restoration in RPCS3.")}${workCards()}<h2 class="section-title">Explore the evidence</h2>${workLinks(["npc", "quests", "qa", "media"])}`,
+      `${pageHead("Project archive", "Selected work", "My work on Free Realms spans three projects. The first focused on researching original content with OSFR. The second focuses on testing a local PS3 restoration in RPCS3. The third is a public website that keeps the game’s pictures in one place.")}${workCards()}<h2 class="section-title">Explore the evidence</h2>${workLinks(["npc", "quests", "qa", "media"])}`,
     );
   },
   about() {
@@ -190,6 +190,37 @@ const pages = {
       <p>I tested the local demo quest, its journal state, and whether a saved reward appeared in equipment.</p>
       </div>
       </div>${workshopShowcase()}${restorationTimeline()}${workLinks(["qa", "quests", "media"])}`,
+    );
+  },
+  archive() {
+    return page(
+      "archive",
+      `${pageHead("Public website", "Free Realms picture archive", "Free Realms closed in 2014. This is a public site where anyone can look through the pictures that are left, from item icons to areas players never got to see.")}<div class="actions archive-actions">${btn("Visit the live site", contact.archive, true, "link")}</div>
+      <dl class="facts-strip">${fact("Collected so far", "More than 10,600 pictures")}${fact("My role", "Gathering game files and deciding what goes on the site")}${fact("Technical assistance", "Claude-assisted searching, file work and page building")}</dl>
+      <div class="media-grid archive-grid">
+      ${archiveShot("archive-items", "", "Item icons", "4,202 icons. Search by name or ID, then open one to see every item that used it.")}
+      ${archiveShot("archive-lost-places", "old-game.html", "Places that never opened", "Silver Hills, Lavender Coast, the Underworld and hidden maps found in the game files.")}
+      ${archiveShot("archive-progress", "", "What is still missing", "Progress bars show how much of the PS3 and PC versions has been saved. Visitors can offer files they still have.")}
+      </div>
+      <div class="editorial-grid">
+      <section class="reading">
+      <h2>Keeping the facts straight</h2>
+      <p>Old game pictures get copied around until nobody knows where they came from. The photo page links back to where each picture was found, and the captions say so when something is not known for sure.</p>
+      <p>The progress bars work the same way. Real PS3 files and stand-ins made from the PC version are counted separately, so a remade file is never passed off as an original.</p>
+      </section>
+      <aside class="aside-panel">
+      <p class="kicker">ALSO ON THE SITE</p>
+      <h3>Trading cards</h3>
+      <p>All five sets of the card game, plus the reward cards.</p>
+      <a class="text-link" href="${contact.archive}cards.html">Browse the cards</a>
+      <hr>
+      <h3>Screenshots and concept art</h3>
+      <p>Press pictures, early maps and artwork, with their sources.</p>
+      <a class="text-link" href="${contact.archive}photos.html">Browse the photos</a>
+      </aside>
+      </div>
+      <p class="annotation">This is a fan site. Free Realms and its artwork belong to Daybreak Game Company.</p>
+      ${workLinks(["ps3", "osfr", "npc"])}`,
     );
   },
   skills() {

@@ -487,3 +487,15 @@ noscript { display: block; padding: 40px 16px; text-align: center; }
 .workshop-grid > :first-child { grid-column: 1 / -1; }
 .workshop-grid .media-card img { display: block; object-position: top; }
 .workshop-showcase > .annotation { margin-top: 20px; }
+
+/* Picture archive */
+.project-card.archive .card-cap { background: linear-gradient(90deg, rgba(255, 182, 39, .16), transparent); }
+.archive .type-icon { color: var(--gold); }
+.card-shot { display: block; border-bottom: 1px solid var(--line); }
+.card-shot img, .archive-shot img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+@media (min-width: 760px) { .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .project-card.archive { grid-column: 1 / -1; display: grid; grid-template: auto 1fr auto / minmax(0, 1.15fr) minmax(0, 1fr); } .archive .card-cap { grid-column: 1 / -1; } .archive .card-shot { grid-row: 2 / 4; border-bottom: 0; border-right: 1px solid var(--line); } }
+.archive-actions { margin: 0 0 30px; }
+.archive-grid { margin-bottom: 44px; }
+.archive-copy { padding: 16px 18px 18px; }
+.archive-copy h3 { margin: 0 0 6px; }
+.archive-copy p { margin: 0; }

@@ -104,11 +104,21 @@ function projectCard(kind) {
     "</div></article>"
   );
 }
+function archiveCard() {
+  return `<article class="project-card archive"><div class="card-cap"><span class="type-icon">${icon("camera")}</span><span class="mono">DEC 2026 — PRESENT</span></div>
+    <a class="card-shot" href="#archive" tabindex="-1" aria-hidden="true"><img src="assets/archive-lost-places.webp" alt="" loading="lazy" width="1400" height="788"></a>
+    <div class="card-copy"><p class="kicker">PUBLIC WEBSITE</p><h3><a href="#archive">Free Realms picture archive</a></h3><p>A searchable fan site for the pictures the game left behind, from item icons to places that never opened.</p></div>
+    <div class="card-tags">${tag("Game preservation")}${tag("Research")}${tag("Live website")}</div></article>`;
+}
+function archiveShot(file, page, title, text) {
+  return `<article class="media-card"><a class="archive-shot" href="${contact.archive}${page}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="assets/${file}.webp" alt="" width="1400" height="788"></a><div class="archive-copy"><h3><a href="${contact.archive}${page}">${title}</a></h3><p>${text}</p></div></article>`;
+}
 function workCards() {
   return (
     '<div class="project-grid">' +
     projectCard("osfr") +
     projectCard("ps3") +
+    archiveCard() +
     "</div>"
   );
 }
